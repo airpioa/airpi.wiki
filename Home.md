@@ -1,3 +1,3 @@
 Welcome to the airpi wiki!
 to start 
-run 
+run wget -O -  | sudo bash
