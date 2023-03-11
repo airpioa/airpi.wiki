@@ -1,6 +1,6 @@
 Welcome to the airpi wiki!
 
-+ What to features of Nass Features
++ Features of Nass
 
 
 + openmediavault includes the following key features
