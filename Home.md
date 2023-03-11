@@ -1,4 +1,4 @@
-Welcome to the airpi wiki!
+Welcome to the Airpi Wiki!
 
 + Features of Nass
 
