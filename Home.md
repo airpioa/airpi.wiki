@@ -1,13 +1,13 @@
 Welcome to the airpi wiki!
 
-What to features of Nass Features
++ What to features of Nass Features
 
 
-openmediavault includes the following key features
- Core
++ openmediavault includes the following key features
+Core
 
-Based on Debian Linux
-Web based administration
++ Based on Debian Linux
++ Web based administration
 Easy system updates via Debian package management
 User management
 Scheduled jobs
