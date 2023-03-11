@@ -8,31 +8,31 @@ Core
 
 + Based on Debian Linux
 + Web based administration
-Easy system updates via Debian package management
-User management
-Scheduled jobs
-Multilanguage support
-Service announcement via DNS-SD/Zeroconf
-Plugin system
++ Easy system updates via Debian package management
++ User management
++ Scheduled jobs
++ Multilanguage support
++ Service announcement via DNS-SD/Zeroconf
++ Plugin system
 …
- Networking
+ + Networking
 
-Link aggregation
-Wake On Lan
-IPv6 support
++ Link aggregation
++ Wake On Lan
++ IPv6 support
 …
- Volume management
+ + Volume management
 
-HDD power management (APM/AAM)
-GPT partitions
-EXT3/EXT4/XFS/JFS/BTRFS/… filesystem support
-Software RAID JBOD/0/1/5/6/…
-Quota (per volume)
-ACL
-Share management
-Snapshot support of shared folders
++ HDD power management (APM/AAM)
++ GPT partitions
++ EXT3/EXT4/XFS/JFS/BTRFS/… filesystem support
++ Software RAID JBOD/0/1/5/6/…
++ Quota (per volume)
++ ACL
++ Share management
++ Snapshot support of shared folders
 …
- Monitoring
+ + Monitoring
 
 Syslog
 Watchdog
