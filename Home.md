@@ -1,6 +1,6 @@
 Welcome to the Airpi Wiki!
 
-+ Features of Nass
++ Features of [Nass](https://www.openmediavault.org/features.html)
 
 
 + openmediavault includes the following key features
@@ -34,37 +34,37 @@ Core
 …
  + Monitoring
 
-Syslog
-Watchdog
-S.M.A.R.T.
-SNMP (v1/2c/3) (read-only)
-Email notifications
-Proactive process and system state monitoring
++ Syslog
++ Watchdog
++ S.M.A.R.T.
++ SNMP (v1/2c/3) (read-only)
++ Email notifications
++ Proactive process and system state monitoring
 …
- Services
+ + Services
 
-SSH
-NFS (v3/v4)
-SMB/CIFS
-RSync
++ SSH
++ NFS (v3/v4)
++ SMB/CIFS
++ RSync
 …
- Plugins
+ + Plugins
 
-With the plugin system it is possible to add additional services, e.g.
++ With the plugin system it is possible to add additional services, e.g.
 
-Antivirus
-DAAP/MPD/RSP server
-LVM
-Shairport
-SNMP
-FTP
-TFTP
-UPS
-USB Backup
-Microsoft OneDrive
-PhotoPrism
-FileBrowser
-S3
-SSH web console
++ Antivirus
++ DAAP/MPD/RSP server
++ LVM
++ Shairport
++ SNMP
++ FTP
++ TFTP
++ UPS
++ USB Backup
++ Microsoft OneDrive
++ PhotoPrism
++ FileBrowser
++ S3
++ SSH web console
 […](https://github.com/openmediavault/openmediavault/tree/master/deb)
 + Plex meda 
