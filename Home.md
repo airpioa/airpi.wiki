@@ -67,3 +67,4 @@ FileBrowser
 S3
 SSH web console
 […](https://github.com/openmediavault/openmediavault/tree/master/deb)
++ Plex meda 
